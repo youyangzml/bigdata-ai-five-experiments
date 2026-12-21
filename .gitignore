@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.npy
+*.npz
+*.pkl
+*.pt
+*.log
+tmp/
+05_youwen_shixu/submission.csv
