@@ -1,0 +1,11 @@
+{
+  "construction": "independent 9-day inputs with a 10th-day low/high target",
+  "privacy": "dates and ticker identifiers removed; samples shuffled; each sample independently rescaled with small day-level perturbations",
+  "train_samples": 442,
+  "test_samples": 231,
+  "input_days": 9,
+  "test_labels_released": false,
+  "date_columns_present": false,
+  "ticker_identifiers_present": false,
+  "price_perturbation_limit_percent": 0.25
+}

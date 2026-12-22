@@ -2,6 +2,7 @@ __pycache__/
 *.pyc
 .DS_Store
 *.npy
+!05_youwen_shixu/student_package/*.npy
 *.npz
 *.pkl
 *.pt
